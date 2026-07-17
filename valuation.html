@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Free property valuation from Neptune Homes — instant rental and sale estimates for North London properties." />
+  <title>Free Valuation | Neptune Homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=7" />
+</head>
+<body>
+  <header class="page-bar">
+    <a href="/" class="page-bar__brand">
+      <img src="/assets/logo.png?v=2" alt="Neptune Homes" height="40" />
+    </a>
+    <button class="burger" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true" hidden>
+    <div class="nav-drawer__backdrop" id="navBackdrop"></div>
+    <aside class="nav-drawer__panel">
+      <div class="nav-drawer__head">
+        <span class="nav-drawer__title">Menu</span>
+        <button class="nav-drawer__close" id="navClose" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="nav-drawer__links">
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#listings">Properties</a>
+        <a href="/services.html">Services</a>
+        <a href="/valuation.html" class="nav-drawer__link--active">Free Valuation</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+      <div class="nav-drawer__footer">
+        <a href="tel:02088888316">020 8888 8316</a>
+        <a href="mailto:enquiries@neptunehomes.london">enquiries@neptunehomes.london</a>
+      </div>
+    </aside>
+  </div>
+
+  <main class="valuation-page">
+    <div class="valuation-page__hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span aria-current="page">Free Valuation</span>
+        </nav>
+        <h1 class="display-title">Free Valuation</h1>
+        <p class="valuation-page__intro">Tell us about your property and receive an instant indicative estimate — built from London market data, postcode demand, and the details you provide.</p>
+      </div>
+    </div>
+
+    <div class="container valuation-page__body">
+      <form class="valuation-form reveal" id="valuationForm" novalidate>
+        <section class="valuation-form__section">
+          <h2>Your details</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First name</label>
+              <input type="text" id="firstName" name="firstName" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last name</label>
+              <input type="text" id="lastName" name="lastName" required autocomplete="family-name" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Telephone</label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+            </div>
+          </div>
+        </section>
+
+        <section class="valuation-form__section">
+          <h2>Property details</h2>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="valuationType">Valuation type</label>
+              <select id="valuationType" name="valuationType" required>
+                <option value="rental">Rental (per month)</option>
+                <option value="sale">Sale price</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="propertyType">Property type</label>
+              <select id="propertyType" name="propertyType" required>
+                <option value="flat">Flat / Apartment</option>
+                <option value="house">House</option>
+                <option value="maisonette">Maisonette</option>
+                <option value="studio">Studio</option>
+                <option value="commercial">Commercial</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="address">Property address</label>
+            <input type="text" id="address" name="address" placeholder="e.g. 12 Tottenham Lane" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="postcode">Postcode</label>
+              <input type="text" id="postcode" name="postcode" placeholder="e.g. N8 9BD" required pattern="[A-Za-z]{1,2}[0-9][0-9A-Za-z]? ?[0-9][A-Za-z]{2}" title="Enter a valid UK postcode" />
+            </div>
+            <div class="form-group">
+              <label for="bedrooms">Bedrooms</label>
+              <select id="bedrooms" name="bedrooms" required>
+                <option value="0">Studio</option>
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bathrooms">Bathrooms</label>
+              <select id="bathrooms" name="bathrooms" required>
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="sqft">Approx. size (sq ft)</label>
+              <input type="number" id="sqft" name="sqft" min="200" max="10000" placeholder="Optional — improves accuracy" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="condition">Condition</label>
+              <select id="condition" name="condition" required>
+                <option value="excellent">Excellent — recently refurbished</option>
+                <option value="good" selected>Good — well maintained</option>
+                <option value="average">Average — dated but functional</option>
+                <option value="poor">Needs modernisation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="furnishing">Furnishing</label>
+              <select id="furnishing" name="furnishing" required>
+                <option value="unfurnished" selected>Unfurnished</option>
+                <option value="part">Part furnished</option>
+                <option value="furnished">Fully furnished</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="outdoor">Outdoor space</label>
+              <select id="outdoor" name="outdoor" required>
+                <option value="none">None</option>
+                <option value="balcony">Balcony / terrace</option>
+                <option value="garden" selected>Garden</option>
+                <option value="both">Garden &amp; balcony</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="parking">Parking</label>
+              <select id="parking" name="parking" required>
+                <option value="none">None</option>
+                <option value="street" selected>Street parking</option>
+                <option value="permit">Resident permit zone</option>
+                <option value="offroad">Off-street / garage</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <section class="valuation-form__section">
+          <h2>Additional information</h2>
+          <p class="valuation-form__hint">Mention recent improvements, transport links, lease length, service charges, or anything else that affects value. Up to 500 words.</p>
+          <div class="form-group">
+            <label for="additionalInfo">Additional notes</label>
+            <textarea id="additionalInfo" name="additionalInfo" rows="8" maxlength="3500" placeholder="e.g. New kitchen fitted 2024, 999-year lease, 2 mins from Crouch End Overground…"></textarea>
+            <div class="word-count" id="wordCount"><span id="wordCountNum">0</span> / 500 words</div>
+          </div>
+        </section>
+
+        <button type="submit" class="btn btn--gold btn--lg btn--full">Get my free valuation</button>
+        <p class="valuation-form__disclaimer">This tool provides an indicative estimate only. A formal valuation requires an in-person inspection by our Crouch End team.</p>
+      </form>
+
+      <aside class="valuation-aside reveal">
+        <div class="info-card">
+          <h3>How it works</h3>
+          <ol class="valuation-steps">
+            <li>Enter your contact details and property information.</li>
+            <li>Our model applies London postcode data, comparable rents, and your property features.</li>
+            <li>Your indicative valuation appears instantly on screen.</li>
+          </ol>
+        </div>
+        <div class="info-card info-card--highlight">
+          <h3>Want a formal valuation?</h3>
+          <p>Nothing beats a local agent who knows the street. Book a free, no-obligation market appraisal at your property.</p>
+          <a href="/contact.html" class="btn btn--gold" style="margin-top:16px">Book an appraisal</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="valuation-modal" id="valuationModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="valuation-modal__backdrop" id="modalBackdrop"></div>
+    <div class="valuation-modal__panel">
+      <button type="button" class="valuation-modal__close" id="modalClose" aria-label="Close">&times;</button>
+      <p class="eyebrow">Your indicative valuation</p>
+      <h2 id="modalTitle" class="valuation-modal__label">Estimated value</h2>
+      <p class="valuation-modal__price" id="modalPrice">—</p>
+      <p class="valuation-modal__range" id="modalRange"></p>
+      <p class="valuation-modal__address" id="modalAddress"></p>
+      <ul class="valuation-modal__factors" id="modalFactors"></ul>
+      <p class="valuation-modal__note" id="modalNote"></p>
+      <div class="valuation-modal__actions">
+        <a href="/contact.html" class="btn btn--gold">Book formal valuation</a>
+        <button type="button" class="btn btn--ghost valuation-modal__dismiss" id="modalDismiss">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="/assets/logo.png?v=2" alt="Neptune Homes" height="36" />
+        <p>Independent letting agents serving Crouch End and North London since our founding on Tottenham Lane.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Office</h4>
+        <address>
+          29 Tottenham Lane<br />
+          Crouch End, London<br />
+          N8 9BD
+        </address>
+        <a href="tel:02088888316">020 8888 8316</a>
+        <a href="mailto:enquiries@neptunehomes.london">enquiries@neptunehomes.london</a>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 9:30am – 6:30pm</p>
+        <p>Saturday: 9:30am – 2:00pm</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigate</h4>
+        <a href="/#about">About</a>
+        <a href="/#listings">Properties</a>
+        <a href="/services.html">Services</a>
+        <a href="/valuation.html">Free Valuation</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>Neptune Homes is a trading name of Neptune Lettings Ltd · Co. 08196847 · VAT 181 0026 51</p>
+      <p>Registered: First Floor, 3 Cumbrian House, 217 Marsh Wall, London E14 9FJ</p>
+      <p>&copy; 2026 Neptune Homes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=7"></script>
+  <script src="/js/valuation.js?v=1"></script>
+</body>
+</html>

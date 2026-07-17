@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Neptune Homes — Crouch End letting agents. Call, email, or visit our Tottenham Lane office." />
+  <title>Contact Us | Neptune Homes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css?v=7" />
+</head>
+<body>
+  <header class="page-bar">
+    <a href="/" class="page-bar__brand">
+      <img src="/assets/logo.png?v=2" alt="Neptune Homes" height="40" />
+    </a>
+    <button class="burger" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div class="nav-drawer" id="navDrawer" aria-hidden="true" hidden>
+    <div class="nav-drawer__backdrop" id="navBackdrop"></div>
+    <aside class="nav-drawer__panel">
+      <div class="nav-drawer__head">
+        <span class="nav-drawer__title">Menu</span>
+        <button class="nav-drawer__close" id="navClose" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="nav-drawer__links">
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#listings">Properties</a>
+        <a href="/services.html">Services</a>
+        <a href="/valuation.html">Free Valuation</a>
+        <a href="/contact.html" class="nav-drawer__link--active">Contact</a>
+      </nav>
+      <div class="nav-drawer__footer">
+        <a href="tel:02088888316">020 8888 8316</a>
+        <a href="mailto:enquiries@neptunehomes.london">enquiries@neptunehomes.london</a>
+      </div>
+    </aside>
+  </div>
+
+  <main class="contact-page">
+    <div class="contact-page__hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1 class="display-title">Get in touch</h1>
+        <p class="contact-page__intro">Whether you're searching for a rental, letting a property, or just have a question — our Crouch End team is here to help.</p>
+      </div>
+    </div>
+
+    <div class="container contact-page__grid">
+      <div class="contact-page__info reveal">
+        <div class="info-card info-card--highlight">
+          <h2>Neptune Homes</h2>
+          <address>
+            29 Tottenham Lane<br />
+            Crouch End, London<br />
+            N8 9BD
+          </address>
+          <div class="info-card__actions">
+            <a href="tel:02088888316" class="info-card__link">020 8888 8316</a>
+            <a href="mailto:enquiries@neptunehomes.london" class="info-card__link">enquiries@neptunehomes.london</a>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>Opening hours</h3>
+          <ul class="hours-list">
+            <li><span>Monday – Friday</span><span>9:30am – 6:30pm</span></li>
+            <li><span>Saturday</span><span>9:30am – 2:00pm</span></li>
+            <li><span>Sunday</span><span>Closed</span></li>
+          </ul>
+        </div>
+
+        <div class="info-card info-card--map">
+          <iframe
+            title="Neptune Homes office location"
+            src="https://maps.google.com/maps?q=29+Tottenham+Lane,+Crouch+End,+London,+N8+9BD&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <div class="info-card info-card--legal">
+          <h3>Company information</h3>
+          <p>Neptune Homes is a trading name of Neptune Lettings Ltd.</p>
+          <p><strong>Registered address:</strong> First Floor, 3 Cumbrian House, 217 Marsh Wall, London, E14 9FJ</p>
+          <p><strong>Company no.</strong> 08196847 · <strong>VAT</strong> 181 0026 51</p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <h2>Submit an enquiry</h2>
+        <p class="contact-form__note">We'll come back to you by your preferred method — usually within one working day.</p>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" name="firstName" required autocomplete="given-name" />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" name="lastName" required autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="phone">Telephone</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" />
+        </div>
+        <div class="form-group">
+          <label for="contactMethod">Preferred contact method</label>
+          <select id="contactMethod" name="contactMethod" required>
+            <option value="">Select…</option>
+            <option value="email">Email</option>
+            <option value="telephone">Telephone</option>
+            <option value="either">Either</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="interest">I'm enquiring about</label>
+          <select id="interest" name="interest">
+            <option value="renting">Renting a property</option>
+            <option value="letting">Letting my property</option>
+            <option value="management">Property management</option>
+            <option value="commercial">Commercial lettings</option>
+            <option value="other">Something else</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you're looking for…"></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--full">Send enquiry</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="/assets/logo.png?v=2" alt="Neptune Homes" height="36" />
+        <p>Independent letting agents serving Crouch End and North London since our founding on Tottenham Lane.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Office</h4>
+        <address>
+          29 Tottenham Lane<br />
+          Crouch End, London<br />
+          N8 9BD
+        </address>
+        <a href="tel:02088888316">020 8888 8316</a>
+        <a href="mailto:enquiries@neptunehomes.london">enquiries@neptunehomes.london</a>
+      </div>
+      <div class="footer__col">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 9:30am – 6:30pm</p>
+        <p>Saturday: 9:30am – 2:00pm</p>
+      </div>
+      <div class="footer__col">
+        <h4>Navigate</h4>
+        <a href="/#about">About</a>
+        <a href="/#listings">Properties</a>
+        <a href="/services.html">Services</a>
+        <a href="/valuation.html">Free Valuation</a>
+        <a href="/contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>Neptune Homes is a trading name of Neptune Lettings Ltd · Co. 08196847 · VAT 181 0026 51</p>
+      <p>Registered: First Floor, 3 Cumbrian House, 217 Marsh Wall, London E14 9FJ</p>
+      <p>&copy; 2026 Neptune Homes. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js?v=7"></script>
+</body>
+</html>
